@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+# personal preparation notes (not part of the submission)
+docs/
+publish_to_github.bat

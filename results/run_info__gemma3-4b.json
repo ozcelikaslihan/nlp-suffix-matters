@@ -1,0 +1,29 @@
+{
+  "ollama_version": "0.40.17",
+  "model": "gemma3:4b",
+  "digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "family": "gemma3",
+  "parameter_size": "3.9B",
+  "quantization_level": "Q4_K_M",
+  "format": "gguf",
+  "fixed_options": {
+    "top_p": 0.95,
+    "top_k": 64,
+    "num_ctx": 2048,
+    "num_predict": 256,
+    "repeat_penalty": 1.0
+  },
+  "temperatures": [
+    0.1,
+    0.7,
+    1.2
+  ],
+  "seeds": [
+    43,
+    44
+  ],
+  "system_prompt": "You are a professional English-to-Turkish translator. Translate the user's text into natural, fluent and grammatically correct Turkish. Preserve the complete meaning: do not add, omit or summarise anything, and keep names and numbers unchanged. Output only the Turkish translation, with no explanations, notes, quotes or labels.",
+  "user_template": "Translate into Turkish:\n{src}",
+  "dataset": "wmt/wmt16 (tr-en), newstest2016",
+  "n_test": 100
+}

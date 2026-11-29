@@ -1,0 +1,10 @@
+requests>=2.31
+pandas>=2.0
+tabulate>=0.9
+matplotlib>=3.7
+sacrebleu>=2.4
+nltk>=3.8
+datasets>=2.18        # optional (data download has a plain-HTTP fallback)
+jupyter
+# optional semantic metric (large download: torch + multilingual BERT):
+# bert-score>=0.3.13
