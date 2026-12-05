@@ -73,7 +73,7 @@ s += [H("2. Setup"),
       table([["Item", "Value"],
              ["Model", "gemma3:4b (Gemma 3, 3.9B parameters, instruction-tuned), quantization <b>Q4_K_M</b>, GGUF, "
                        "digest 68ceab7e468a…38df7"],
-             ["Runtime", "Ollama 0.40.17, local REST API /api/chat, stream=false"],
+             ["Runtime", "Ollama 0.40.17, local REST API /api/chat, stream=false. (Ollama auto-updated to 0.40.19 before the video was recorded; same model digest and parameters, but some live outputs differ, so seeded outputs are only reproducible with the same Ollama version.)"],
              ["Varied", "temperature ∈ {0.1, 0.7, 1.2}"],
              ["Fixed", "seed 42 (main run; full repeats with seeds 43 and 44), top_p 0.95, top_k 64, num_ctx 2048 "
                        "(context length), num_predict 256, repeat_penalty 1.0"],
