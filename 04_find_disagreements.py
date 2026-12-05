@@ -15,7 +15,8 @@ import config
 from src.metrics import tokenize
 from src.pipeline import run_name
 
-sys.stdout.reconfigure(encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"):  # not available inside Jupyter
+    sys.stdout.reconfigure(encoding="utf-8")
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--model", default=config.MODEL)

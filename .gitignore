@@ -3,6 +3,6 @@ __pycache__/
 .ipynb_checkpoints/
 # personal preparation notes (not part of the submission)
 docs/
-*.bat.tmp
 update_github.bat
 publish_to_github.bat
+run_notebook_and_push.bat

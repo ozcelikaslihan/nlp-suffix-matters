@@ -3,7 +3,8 @@ import sys
 
 from src.data import prepare, load
 
-sys.stdout.reconfigure(encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"):  # not available inside Jupyter
+    sys.stdout.reconfigure(encoding="utf-8")
 
 if __name__ == "__main__":
     prepare()

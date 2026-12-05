@@ -14,7 +14,8 @@ from src.data import load
 from src.llm import OllamaClient
 from src.prompts import build_messages, clean_output
 
-sys.stdout.reconfigure(encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"):  # not available inside Jupyter
+    sys.stdout.reconfigure(encoding="utf-8")
 
 # New sentences, NOT in the dataset. References are my own Turkish translations.
 NEW_SENTENCES = [

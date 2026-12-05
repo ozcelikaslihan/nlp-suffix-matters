@@ -13,7 +13,8 @@ from src import metrics
 from src.plots import plot_temperature
 from src.pipeline import find_runs, load_outputs, run_name
 
-sys.stdout.reconfigure(encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"):  # not available inside Jupyter
+    sys.stdout.reconfigure(encoding="utf-8")
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--model", default=config.MODEL)

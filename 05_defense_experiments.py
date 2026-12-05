@@ -22,7 +22,8 @@ from src.llm import OllamaClient
 from src.pipeline import run_name, translate_rows, load_outputs
 from src.prompts import build_batch_messages, parse_batch_output, build_messages, clean_output
 
-sys.stdout.reconfigure(encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"):  # not available inside Jupyter
+    sys.stdout.reconfigure(encoding="utf-8")
 ap = argparse.ArgumentParser()
 ap.add_argument("experiment", choices=["ablation_prompt", "ablation_metric", "repeat", "fewshot",
                                         "batch", "tokens", "glossary"])
